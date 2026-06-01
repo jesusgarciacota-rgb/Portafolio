@@ -64,7 +64,9 @@ const PORTAFOLIO_DATA = {
             id: "introduccion",
             titulo: "Introducción",
             descripcion: "La fotografía es mucho más que el registro mecánico de la realidad: es un lenguaje visual que permite interpretar el mundo, comunicar ideas y preservar memorias. A través del lente, el fotógrafo selecciona, encuadra y decide qué merece ser recordado.\n\nEste portafolio reúne las evidencias fotográficas realizadas durante el curso de Realización de Contenidos Fotográficos. Cada sección representa una etapa de aprendizaje técnico y creativo: desde los ejercicios fundamentales de iluminación y exposición, hasta la fotografía de calle, el retrato en estudio con flash y la fotografía de producto.\n\nCada galería está acompañada de una descripción que contextualiza la actividad, el tipo de fotografía abordada y los aprendizajes obtenidos durante su realización.",
-            imagenes: []
+            imagenes: [
+                "introduccion.jpeg"
+            ]
         },
         {
             id: "lectura-exposicion",
@@ -122,6 +124,37 @@ const PORTAFOLIO_DATA = {
                 "Foto producto/Foto producto/IMG_0648.jpeg",
                 "Foto producto/Foto producto/IMG_0773.jpeg",
                 "Foto producto/Foto producto/IMG_0780.jpeg"
+            ]
+        },
+        {
+            id: "modificadores-luz",
+            titulo: "Modificadores de Luz",
+            descripcion: "Los modificadores de luz son herramientas esenciales en la fotografía de estudio que permiten controlar la calidad, dirección e intensidad de la iluminación. Su uso transforma por completo el resultado final de una imagen.\n\nEn esta actividad se exploraron diferentes tipos de modificadores como softbox, paraguas, beauty dish y reflectores, observando cómo cada uno genera distintos efectos sobre el sujeto: desde luces suaves y envolventes hasta contrastes marcados y sombras definidas.",
+            imagenes: [
+                "Modificadores de luz/Modificadores de luz/ARANZA_APBA.jpg",
+                "Modificadores de luz/Modificadores de luz/ARANZA_APBA(1).jpg",
+                "Modificadores de luz/Modificadores de luz/ITZEL_APBA.jpg"
+            ]
+        },
+        {
+            id: "feria-libro",
+            titulo: "Feria del Libro",
+            descripcion: "La fotografía en eventos culturales como una feria del libro combina el registro documental con la expresión artística. Se trata de capturar la atmósfera, los detalles y los momentos significativos que definen la experiencia.\n\nEsta galería reúne imágenes tomadas durante la visita a la Feria del Libro, donde se documentaron espacios, personas, actividades y la riqueza visual que este tipo de eventos ofrece al observador atento.",
+            imagenes: [
+                "Feria del libro/Feria del libro/APBA.jpg",
+                "Feria del libro/Feria del libro/APBA(1).jpg",
+                "Feria del libro/Feria del libro/APBA(2).jpg"
+            ]
+        },
+        {
+            id: "distancia-focal",
+            titulo: "Distancia Focal",
+            descripcion: "La distancia focal determina el campo de visión, la perspectiva y la compresión de planos en una fotografía. Comprender cómo cada lente transforma la escena es fundamental para elegir la herramienta adecuada según la intención visual.\n\nEn este ejercicio se compararon diferentes distancias focales (24mm, 30mm, 35mm y 55mm) fotografiando el mismo sujeto, observando cómo cada una modifica la relación entre el sujeto y su entorno, la profundidad de campo y la sensación de proximidad.",
+            imagenes: [
+                "Distancia focal/Distancia focal/24mm_APBA.jpeg",
+                "Distancia focal/Distancia focal/30mm_APBA.jpeg",
+                "Distancia focal/Distancia focal/35mm_APBA.jpeg",
+                "Distancia focal/Distancia focal/55mm_APBA.jpeg"
             ]
         }
     ]
