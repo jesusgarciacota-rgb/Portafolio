@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio de Evidencias — Ashley Paloma Becerra Atilano</title>
+    <meta name="description" content="Portafolio de evidencias fotográficas — Ashley Paloma Becerra Atilano, Grupo 552">
+
+    <!-- Google Fonts: Playfair Display (títulos) + Poppins (cuerpo) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Estilos del portafolio -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- ═══ PORTADA (se genera dinámicamente desde script.js) ═══ -->
+    <section class="portada" id="portada"></section>
+
+    <!-- ═══ SECCIÓN DE TABS Y CONTENIDO ═══ -->
+    <div id="seccion-tabs">
+
+        <!-- Barra de navegación con pestañas (se genera dinámicamente) -->
+        <nav class="tabs-nav">
+            <div class="tabs-contenedor" id="tabs-contenedor"></div>
+        </nav>
+
+        <!-- Contenido principal -->
+        <main class="contenido-principal">
+
+            <!-- Panel de Presentación Personal (se genera dinámicamente) -->
+            <div class="tab-panel" id="panel-presentacion"></div>
+
+            <!-- Paneles de actividades (se generan dinámicamente) -->
+            <div id="paneles-actividades"></div>
+
+        </main>
+    </div>
+
+    <!-- ═══ FOOTER (se genera dinámicamente desde script.js) ═══ -->
+    <footer class="footer" id="footer"></footer>
+
+    <!-- ═══ MODAL LIGHTBOX ═══ -->
+    <div class="lightbox" id="lightbox">
+        <button class="lightbox-cerrar" onclick="cerrarLightbox()" aria-label="Cerrar">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+            </svg>
+        </button>
+        <button class="lightbox-nav lightbox-prev" onclick="navegarLightbox(-1)" aria-label="Anterior">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/>
+            </svg>
+        </button>
+        <img class="lightbox-imagen" id="lightbox-img" src="" alt="">
+        <button class="lightbox-nav lightbox-next" onclick="navegarLightbox(1)" aria-label="Siguiente">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/>
+            </svg>
+        </button>
+        <div class="lightbox-contador" id="lightbox-contador"></div>
+    </div>
+
+    <!-- ═══ DATOS DEL PORTAFOLIO (editar este archivo para cambiar contenido) ═══ -->
+    <script src="actividades.js"></script>
+
+    <!-- ═══ LÓGICA PRINCIPAL ═══ -->
+    <script src="script.js"></script>
+
+</body>
+</html>
