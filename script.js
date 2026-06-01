@@ -266,9 +266,14 @@
         if (!footer) return;
 
         var anio = new Date().getFullYear();
+        var materiaHTML = '';
+        if (PORTAFOLIO_DATA.portada.materia) {
+            materiaHTML = '<p class="footer-materia">' + escapeHTML(PORTAFOLIO_DATA.portada.materia) + '</p>';
+        }
         footer.innerHTML = `
             <p class="footer-nombre">${escapeHTML(PORTAFOLIO_DATA.portada.nombre)}</p>
             <p class="footer-info">Grupo ${escapeHTML(PORTAFOLIO_DATA.portada.grupo)}</p>
+            ${materiaHTML}
             <p class="footer-titulo">${escapeHTML(PORTAFOLIO_DATA.portada.titulo)} · ${anio}</p>
         `;
     }

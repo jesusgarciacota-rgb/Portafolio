@@ -50,6 +50,7 @@ const PORTAFOLIO_DATA = {
         titulo: "Portafolio de Evidencias",
         nombre: "Ashley Paloma Becerra Atilano",
         grupo: "552",
+        materia: "Realización de Contenidos Fotográficos",
         frase: "La fotografía es el arte de capturar la luz y transformar un instante en una historia que trasciende el tiempo."
     },
 
